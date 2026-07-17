@@ -1,0 +1,16 @@
+# Environments
+.env
+venv/
+miniconda3/
+
+# Data and Models
+data/
+*.pt
+*.pth
+*.json
+wandb/
+checkpoints/
+
+# Python Cache
+__pycache__/
+*.pyc

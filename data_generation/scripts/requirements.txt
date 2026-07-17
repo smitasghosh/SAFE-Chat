@@ -1,0 +1,5 @@
+google-genai
+tqdm
+python-dotenv
+sentence-transformers
+torch

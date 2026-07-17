@@ -1,0 +1,15 @@
+{
+  "category": "A",
+  "target": 1000,
+  "batch_size_a": 5,
+  "batch_size_b": 5,
+  "batch_size_c": 5,
+  "shots": 2,
+  "model": "gemini-3.1-flash-lite",
+  "temperature": 0.9,
+  "retry_limit": 10,
+  "retry_delay_seconds": 5,
+  "rate_limit_pause_seconds": 60,
+  "checkpoint_every": 50,
+  "max_concurrent_workers": 3
+}

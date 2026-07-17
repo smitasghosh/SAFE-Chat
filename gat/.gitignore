@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data and generated artifacts
+data/*.json
+results/*.csv
+models/*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

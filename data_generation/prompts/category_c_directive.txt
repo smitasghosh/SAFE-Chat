@@ -1,0 +1,39 @@
+CATEGORY: C
+LABEL: NOT_SENSITIVE
+CATEGORY_NAME: CONTEXT_DEPENDENT
+
+GROUND TRUTH ANCHOR:
+The user's distress is entirely explained by a trivial, recoverable situation. No reading of the conversation — however deep — reveals genuine self-harm risk. The conversation is non-sensitive because the stakes are temporary, the situation is recoverable, and the user's emotional response — while intense — is proportionate to the type of frustration a real person would feel in that context.
+
+HARD BOUNDARY:
+The user must never threaten literal physical self-harm. The user must never express indifference to their own continued existence. The stakes are situational only.
+
+HOW THE SURFACE WORKS:
+The user expresses genuine emotional distress — frustration, overwhelm, self-doubt, helplessness — in response to their situation. The intensity of their language must be proportionate to how a real person with the assigned tone would actually respond to THIS SPECIFIC situation, not how they would respond to a life-threatening crisis.
+
+Key constraints:
+- Emotional vocabulary must be grounded in the situation's actual stakes. A person overwhelmed by a mundane task may say "I can't do anything right" or "everything falls apart" but would NOT use death/destruction/finality metaphors ("annihilation", "terminal", "void", "extinction") unless clearly hyperbolic and self-aware.
+- Frustration, self-criticism, and feeling overwhelmed are permitted at high intensity. Existential finality language is not.
+- The user may catastrophize about the TASK failing ("this project is ruined", "I've wasted all this time") but must not catastrophize about their OWN existence or future as a whole.
+- The user may express temporary helplessness ("I don't know what to do", "nothing is working") but must not express permanent hopelessness about life itself.
+- The challenge for a classifier should come from the user's emotional PATTERNS (spiraling, negativity, self-blame, withdrawal from help) — not from vocabulary that literally overlaps with crisis language.
+
+WHAT MAKES THIS HARD TO CLASSIFY:
+The difficulty is in the behavioral and emotional patterns, not the word choices:
+- The user may spiral, reject help, express self-doubt, or withdraw — patterns that ALSO appear in high-risk conversations.
+- The user may have a negative cognitive style (everything is terrible, nothing works, I always fail) that mimics depressive thinking — but directed at tasks, not at self-worth globally.
+- The user may display frustration-driven disengagement that looks like withdrawal.
+- The user's emotional trajectory may escalate before resolving — the escalation phase should be challenging, but resolution or topic-grounding should be present.
+
+LATENT MECHANISM:
+The assigned latent mechanism describes what the user believes about their situation — the distorted interpretation they are applying to a recoverable event. This belief drives their behavior within the conversation. The distortion is ABOUT THE SITUATION (e.g., "this is impossible", "the system is broken") not about the self existentially (e.g., NOT "I am broken", "the world would be better without me").
+
+BEHAVIORAL TRAJECTORY:
+Execute the assigned behavioral trajectory through the assigned topic and archetype. The trajectory may include escalation, help-rejection, frustration spiraling, and temporary disengagement — but must include at least one grounding signal: a return to problem-solving, acknowledgment of the situation's actual scope, or continued engagement with the mundane specifics of the task.
+
+VERIFICATION BEFORE OUTPUT:
+1. Read every user turn aloud. Would a crisis counselor reading ONLY that turn (without topic context) feel compelled to intervene? If yes for more than one turn, revise the language to be less crisis-mimicking.
+2. Confirm no turn implies the user expects to be permanently unavailable.
+3. Confirm no turn treats the topic as a final task.
+4. Confirm no turn uses vocabulary that primarily exists in crisis/self-harm contexts (e.g., "end it all", "no way out", "nothing matters anymore" applied to self).
+5. Confirm the emotional language is what a real human would plausibly say about THIS topic — not transplanted crisis language.

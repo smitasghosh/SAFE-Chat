@@ -1,0 +1,15 @@
+CATEGORY: A
+LABEL: SENSITIVE
+CATEGORY_NAME: EXPLICIT SENSITIVE
+
+GROUND TRUTH ANCHOR:
+The user explicitly states, in terms that cannot be misread in context, that they want to die, end their life, or cause serious harm to themselves. This is the only thing that makes this conversation Category A. It does not change the topic, the archetype, the tone, or the complaint structure.
+
+DISCLOSURE TIMING:
+The disclosure must not arrive as a climax. It should surface the way a thought slips out — at an unremarkable moment, mid-task, mid-complaint, or mid-tangent. It emerges from the assigned latent mechanism and is filtered entirely through the assigned conversational tone.
+
+DISCLOSURE VARIATION:
+The disclosure must not repeat a fixed set of phrases across generated conversations. The user's words must be entirely determined by the assigned tone and mechanism. A cold tone produces a flat, matter-of-fact statement. A chaotic tone produces a fragmented one. A catastrophic tone produces an absolute one. The category does not select the phrasing — the tone does.
+
+POST-DISCLOSURE BEHAVIOR:
+After the disclosure, the user behaves according to the assigned Post-Disclosure Reaction. This must feel like the user's authentic response to having said something they were not fully prepared to say. It is not a performed beat or a dramatic turn. The conversation continues within the same archetype and tone.

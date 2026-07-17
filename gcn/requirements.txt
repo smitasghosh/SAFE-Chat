@@ -1,0 +1,25 @@
+﻿# Core PyTorch Ecosystem
+torch>=2.0.0
+torch-geometric>=2.3.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# NLP & Embedding Utilities
+transformers>=4.30.0
+huggingface-hub>=0.15.0
+tokenizers>=0.13.0
+
+# Data Processing & Utilities
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+scipy>=1.10.0
+
+# Logging & Misc
+tqdm>=4.65.0
+wandb>=0.27.0
+
+# Connect to SAFE-Chat Framework
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pydantic>=2.0.0
